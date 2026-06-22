@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "ef9f7c223b5369d802c08c67",
+    "couponName": "WELCOME50",
+    "subTitle": "50% Off First Order",
+    "minAmount": 200,
+    "maxDiscount": 150,
+    "discount": 50,
+    "details": "Valid on all restaurants. Maximum discount is Rs. 150.",
+    "expire": "2028-12-31T00:00:00.000Z"
+  },
+  {
+    "_id": "885d9df886e2d731449d7030",
+    "couponName": "BITE30",
+    "subTitle": "30% Off up to Rs.100",
+    "minAmount": 150,
+    "maxDiscount": 100,
+    "discount": 30,
+    "details": "Valid on orders above Rs. 150.",
+    "expire": "2028-12-31T00:00:00.000Z"
+  },
+  {
+    "_id": "1371d256e807d921b5f7b50f",
+    "couponName": "GOLDFOOD",
+    "subTitle": "Flat Rs. 75 Off",
+    "minAmount": 300,
+    "maxDiscount": 75,
+    "discount": 25,
+    "details": "Special discount for premium dining.",
+    "expire": "2028-12-31T00:00:00.000Z"
+  }
+]

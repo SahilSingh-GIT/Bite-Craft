@@ -1,0 +1,1067 @@
+[
+  {
+    "_id": "rst_m8i8l5ir",
+    "name": "Bella Italia",
+    "cuisine": "Italian",
+    "address": "42 MG Road, Bangalore",
+    "isVeg": false,
+    "deliveryTime": "25-35",
+    "minOrder": 250,
+    "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop",
+    "rating": 4.5,
+    "numReviews": 182,
+    "reviews": [
+      {
+        "_id": "rev_9cpn7voo",
+        "name": "Kiran P",
+        "rating": 5,
+        "comment": "Average, could be better.",
+        "createdAt": "2026-06-21T02:57:33.199Z"
+      },
+      {
+        "_id": "rev_zyero7xs",
+        "name": "Aisha B",
+        "rating": 4,
+        "comment": "Very fresh ingredients.",
+        "createdAt": "2026-06-08T23:23:04.895Z"
+      },
+      {
+        "_id": "rev_i9ijmexr",
+        "name": "Kiran P",
+        "rating": 5,
+        "comment": "Very fresh ingredients.",
+        "createdAt": "2026-06-27T12:37:46.171Z"
+      },
+      {
+        "_id": "rev_g708x34x",
+        "name": "Rahul S",
+        "rating": 4,
+        "comment": "Will order again!",
+        "createdAt": "2026-07-03T14:27:04.971Z"
+      },
+      {
+        "_id": "rev_3b8kjr4u",
+        "name": "Divya N",
+        "rating": 5,
+        "comment": "Very fresh ingredients.",
+        "createdAt": "2026-06-05T08:50:16.667Z"
+      },
+      {
+        "_id": "rev_9wwz7h4f",
+        "name": "Rahul S",
+        "rating": 5,
+        "comment": "Average, could be better.",
+        "createdAt": "2026-07-02T07:31:13.410Z"
+      },
+      {
+        "_id": "rev_xiyqc602",
+        "name": "Priya M",
+        "rating": 5,
+        "comment": "Fantastic quality!",
+        "createdAt": "2026-06-18T04:06:03.714Z"
+      },
+      {
+        "_id": "rev_6br2ptfz",
+        "name": "Aisha B",
+        "rating": 4,
+        "comment": "Absolutely loved it!",
+        "createdAt": "2026-06-09T14:37:57.265Z"
+      },
+      {
+        "_id": "rev_znur2liv",
+        "name": "Rahul S",
+        "rating": 5,
+        "comment": "Absolutely loved it!",
+        "createdAt": "2026-06-19T12:31:36.333Z"
+      }
+    ],
+    "createdAt": "2025-07-25T17:13:28.117Z"
+  },
+  {
+    "_id": "rst_i7egt47p",
+    "name": "Tandoori Palace",
+    "cuisine": "Indian",
+    "address": "18 Brigade Road, Bangalore",
+    "isVeg": false,
+    "deliveryTime": "30-40",
+    "minOrder": 200,
+    "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&auto=format&fit=crop",
+    "rating": 4.3,
+    "numReviews": 241,
+    "reviews": [
+      {
+        "_id": "rev_2m1mjn3n",
+        "name": "Divya N",
+        "rating": 5,
+        "comment": "Will order again!",
+        "createdAt": "2026-06-12T21:06:29.920Z"
+      },
+      {
+        "_id": "rev_kzf6wtqh",
+        "name": "Sunita T",
+        "rating": 4,
+        "comment": "Absolutely loved it!",
+        "createdAt": "2026-06-19T21:32:05.840Z"
+      },
+      {
+        "_id": "rev_ek5b6e7o",
+        "name": "Aisha B",
+        "rating": 5,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-28T15:23:06.911Z"
+      },
+      {
+        "_id": "rev_lga8qsxq",
+        "name": "Arjun K",
+        "rating": 4,
+        "comment": "Will order again!",
+        "createdAt": "2026-07-02T01:59:52.457Z"
+      },
+      {
+        "_id": "rev_7c6clwo1",
+        "name": "Kiran P",
+        "rating": 5,
+        "comment": "Will order again!",
+        "createdAt": "2026-06-15T06:38:16.018Z"
+      },
+      {
+        "_id": "rev_q67dicpz",
+        "name": "Sunita T",
+        "rating": 4,
+        "comment": "Average, could be better.",
+        "createdAt": "2026-07-02T10:55:04.396Z"
+      },
+      {
+        "_id": "rev_zt3w7fdq",
+        "name": "Priya M",
+        "rating": 4,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-21T23:56:42.969Z"
+      },
+      {
+        "_id": "rev_asg6klyy",
+        "name": "Divya N",
+        "rating": 5,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-29T00:46:40.366Z"
+      },
+      {
+        "_id": "rev_9qjhpcqg",
+        "name": "Divya N",
+        "rating": 4,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-11T04:42:16.006Z"
+      },
+      {
+        "_id": "rev_zcse8qn5",
+        "name": "Sunita T",
+        "rating": 4,
+        "comment": "Absolutely loved it!",
+        "createdAt": "2026-07-01T23:08:29.134Z"
+      },
+      {
+        "_id": "rev_dfgxyq89",
+        "name": "Arjun K",
+        "rating": 5,
+        "comment": "Great taste and quick delivery.",
+        "createdAt": "2026-06-19T01:51:30.756Z"
+      },
+      {
+        "_id": "rev_8mtyghcd",
+        "name": "Rahul S",
+        "rating": 4,
+        "comment": "Fantastic quality!",
+        "createdAt": "2026-06-24T04:31:40.727Z"
+      }
+    ],
+    "createdAt": "2026-06-24T04:28:36.038Z"
+  },
+  {
+    "_id": "rst_xot8ca61",
+    "name": "Dragon Wok",
+    "cuisine": "Chinese",
+    "address": "7 Church Street, Bangalore",
+    "isVeg": false,
+    "deliveryTime": "20-30",
+    "minOrder": 180,
+    "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=800&auto=format&fit=crop",
+    "rating": 4.1,
+    "numReviews": 155,
+    "reviews": [
+      {
+        "_id": "rev_dinl2bkl",
+        "name": "Kiran P",
+        "rating": 5,
+        "comment": "Great taste and quick delivery.",
+        "createdAt": "2026-07-03T18:14:12.799Z"
+      },
+      {
+        "_id": "rev_4y7bwpue",
+        "name": "Arjun K",
+        "rating": 4,
+        "comment": "Great taste and quick delivery.",
+        "createdAt": "2026-06-12T07:55:25.950Z"
+      },
+      {
+        "_id": "rev_msd1699m",
+        "name": "Arjun K",
+        "rating": 5,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-07T07:25:27.082Z"
+      },
+      {
+        "_id": "rev_dopjahki",
+        "name": "Priya M",
+        "rating": 5,
+        "comment": "Great taste and quick delivery.",
+        "createdAt": "2026-06-16T17:06:09.041Z"
+      },
+      {
+        "_id": "rev_g7j1ww5a",
+        "name": "Divya N",
+        "rating": 4,
+        "comment": "Average, could be better.",
+        "createdAt": "2026-06-24T11:08:23.772Z"
+      },
+      {
+        "_id": "rev_nxmljjzu",
+        "name": "Priya M",
+        "rating": 5,
+        "comment": "Will order again!",
+        "createdAt": "2026-06-14T17:47:44.229Z"
+      },
+      {
+        "_id": "rev_9495d53o",
+        "name": "Kiran P",
+        "rating": 4,
+        "comment": "Average, could be better.",
+        "createdAt": "2026-06-17T01:17:36.580Z"
+      }
+    ],
+    "createdAt": "2026-01-10T05:04:52.027Z"
+  },
+  {
+    "_id": "rst_ui3ek25a",
+    "name": "Sakura Garden",
+    "cuisine": "Japanese",
+    "address": "55 Lavelle Road, Bangalore",
+    "isVeg": false,
+    "deliveryTime": "35-45",
+    "minOrder": 350,
+    "image": "https://images.unsplash.com/photo-1580822184713-fc5400e7fe10?w=800&auto=format&fit=crop",
+    "rating": 4.7,
+    "numReviews": 98,
+    "reviews": [
+      {
+        "_id": "rev_eld036ox",
+        "name": "Vikram R",
+        "rating": 4,
+        "comment": "Absolutely loved it!",
+        "createdAt": "2026-06-29T22:49:49.888Z"
+      },
+      {
+        "_id": "rev_0asrsjzt",
+        "name": "Vikram R",
+        "rating": 4,
+        "comment": "Fantastic quality!",
+        "createdAt": "2026-06-12T10:53:48.005Z"
+      },
+      {
+        "_id": "rev_06l41j2t",
+        "name": "Rahul S",
+        "rating": 5,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-06T21:45:39.102Z"
+      },
+      {
+        "_id": "rev_45us9gmg",
+        "name": "Rahul S",
+        "rating": 4,
+        "comment": "Average, could be better.",
+        "createdAt": "2026-06-15T14:06:45.195Z"
+      }
+    ],
+    "createdAt": "2026-03-10T13:42:28.452Z"
+  },
+  {
+    "_id": "rst_d217sl3n",
+    "name": "Burger Republic",
+    "cuisine": "American",
+    "address": "12 Residency Road, Bangalore",
+    "isVeg": false,
+    "deliveryTime": "15-25",
+    "minOrder": 150,
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&auto=format&fit=crop",
+    "rating": 4.2,
+    "numReviews": 312,
+    "reviews": [
+      {
+        "_id": "rev_6o6mpl54",
+        "name": "Rahul S",
+        "rating": 5,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-22T17:49:16.487Z"
+      },
+      {
+        "_id": "rev_jbgoedqm",
+        "name": "Kiran P",
+        "rating": 4,
+        "comment": "Fantastic quality!",
+        "createdAt": "2026-06-07T23:41:20.685Z"
+      },
+      {
+        "_id": "rev_fm8z2p86",
+        "name": "Sunita T",
+        "rating": 5,
+        "comment": "Absolutely loved it!",
+        "createdAt": "2026-06-11T10:08:19.337Z"
+      },
+      {
+        "_id": "rev_eq7rkgg8",
+        "name": "Kiran P",
+        "rating": 4,
+        "comment": "Fantastic quality!",
+        "createdAt": "2026-06-17T14:06:14.198Z"
+      },
+      {
+        "_id": "rev_y9519xuh",
+        "name": "Vikram R",
+        "rating": 5,
+        "comment": "Very fresh ingredients.",
+        "createdAt": "2026-06-07T08:41:57.588Z"
+      },
+      {
+        "_id": "rev_0d37zcbo",
+        "name": "Divya N",
+        "rating": 4,
+        "comment": "Absolutely loved it!",
+        "createdAt": "2026-06-24T19:36:47.154Z"
+      },
+      {
+        "_id": "rev_ti0aocgq",
+        "name": "Vikram R",
+        "rating": 4,
+        "comment": "Very fresh ingredients.",
+        "createdAt": "2026-06-12T07:17:43.668Z"
+      },
+      {
+        "_id": "rev_fonso833",
+        "name": "Aisha B",
+        "rating": 5,
+        "comment": "Great taste and quick delivery.",
+        "createdAt": "2026-06-12T22:02:54.859Z"
+      },
+      {
+        "_id": "rev_qijmqich",
+        "name": "Vikram R",
+        "rating": 5,
+        "comment": "Great taste and quick delivery.",
+        "createdAt": "2026-06-23T17:26:42.664Z"
+      },
+      {
+        "_id": "rev_z6wtzuq2",
+        "name": "Sunita T",
+        "rating": 4,
+        "comment": "Will order again!",
+        "createdAt": "2026-06-19T06:16:03.671Z"
+      },
+      {
+        "_id": "rev_v9o5n4e1",
+        "name": "Divya N",
+        "rating": 4,
+        "comment": "Fantastic quality!",
+        "createdAt": "2026-06-14T06:19:08.388Z"
+      },
+      {
+        "_id": "rev_if51ftad",
+        "name": "Priya M",
+        "rating": 5,
+        "comment": "Very fresh ingredients.",
+        "createdAt": "2026-06-10T18:16:32.608Z"
+      },
+      {
+        "_id": "rev_s4w7c6cg",
+        "name": "Sunita T",
+        "rating": 5,
+        "comment": "Value for money!",
+        "createdAt": "2026-07-02T09:00:23.889Z"
+      },
+      {
+        "_id": "rev_ys2z0zm2",
+        "name": "Aisha B",
+        "rating": 4,
+        "comment": "Great taste and quick delivery.",
+        "createdAt": "2026-06-07T03:35:01.645Z"
+      },
+      {
+        "_id": "rev_xlkhii68",
+        "name": "Kiran P",
+        "rating": 5,
+        "comment": "Average, could be better.",
+        "createdAt": "2026-06-29T02:51:20.489Z"
+      }
+    ],
+    "createdAt": "2025-08-30T09:14:32.013Z"
+  },
+  {
+    "_id": "rst_jmui3gu4",
+    "name": "La Pizzeria",
+    "cuisine": "Italian",
+    "address": "33 Indiranagar, Bangalore",
+    "isVeg": false,
+    "deliveryTime": "25-40",
+    "minOrder": 220,
+    "image": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=800&auto=format&fit=crop",
+    "rating": 4.4,
+    "numReviews": 203,
+    "reviews": [
+      {
+        "_id": "rev_nz8f7i0y",
+        "name": "Sunita T",
+        "rating": 5,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-27T06:33:13.043Z"
+      },
+      {
+        "_id": "rev_3eo2ni6h",
+        "name": "Sunita T",
+        "rating": 4,
+        "comment": "Average, could be better.",
+        "createdAt": "2026-06-25T05:40:36.638Z"
+      },
+      {
+        "_id": "rev_zhzg2ysf",
+        "name": "Divya N",
+        "rating": 5,
+        "comment": "Average, could be better.",
+        "createdAt": "2026-06-07T16:18:45.850Z"
+      },
+      {
+        "_id": "rev_zexg4hrc",
+        "name": "Rahul S",
+        "rating": 5,
+        "comment": "Absolutely loved it!",
+        "createdAt": "2026-06-06T11:43:48.501Z"
+      },
+      {
+        "_id": "rev_qmriibh7",
+        "name": "Kiran P",
+        "rating": 4,
+        "comment": "Absolutely loved it!",
+        "createdAt": "2026-06-17T06:22:45.839Z"
+      },
+      {
+        "_id": "rev_h1neza8s",
+        "name": "Priya M",
+        "rating": 4,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-10T15:42:30.219Z"
+      },
+      {
+        "_id": "rev_s5fuydth",
+        "name": "Kiran P",
+        "rating": 4,
+        "comment": "Will order again!",
+        "createdAt": "2026-06-20T00:32:12.887Z"
+      },
+      {
+        "_id": "rev_y5lcoqb3",
+        "name": "Sunita T",
+        "rating": 4,
+        "comment": "Great taste and quick delivery.",
+        "createdAt": "2026-06-09T00:56:31.983Z"
+      },
+      {
+        "_id": "rev_tqbjs080",
+        "name": "Kiran P",
+        "rating": 4,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-26T01:06:20.184Z"
+      },
+      {
+        "_id": "rev_gff81x3x",
+        "name": "Rahul S",
+        "rating": 5,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-19T09:25:00.606Z"
+      }
+    ],
+    "createdAt": "2026-03-15T01:53:04.787Z"
+  },
+  {
+    "_id": "rst_ovtwk4bw",
+    "name": "Green Bowl",
+    "cuisine": "Healthy",
+    "address": "9 Koramangala, Bangalore",
+    "isVeg": true,
+    "deliveryTime": "20-30",
+    "minOrder": 200,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&auto=format&fit=crop",
+    "rating": 4.6,
+    "numReviews": 127,
+    "reviews": [
+      {
+        "_id": "rev_r7i3f00o",
+        "name": "Arjun K",
+        "rating": 5,
+        "comment": "Fantastic quality!",
+        "createdAt": "2026-06-14T08:25:06.508Z"
+      },
+      {
+        "_id": "rev_2bwfvb07",
+        "name": "Rahul S",
+        "rating": 5,
+        "comment": "Very fresh ingredients.",
+        "createdAt": "2026-06-27T23:12:41.971Z"
+      },
+      {
+        "_id": "rev_m0b11alp",
+        "name": "Rahul S",
+        "rating": 4,
+        "comment": "Very fresh ingredients.",
+        "createdAt": "2026-06-11T12:10:08.563Z"
+      },
+      {
+        "_id": "rev_y67c0hiv",
+        "name": "Rahul S",
+        "rating": 4,
+        "comment": "Very fresh ingredients.",
+        "createdAt": "2026-06-18T01:11:50.364Z"
+      },
+      {
+        "_id": "rev_ybtvsox5",
+        "name": "Rahul S",
+        "rating": 4,
+        "comment": "Very fresh ingredients.",
+        "createdAt": "2026-07-04T15:24:14.590Z"
+      },
+      {
+        "_id": "rev_9o5ki2ng",
+        "name": "Divya N",
+        "rating": 4,
+        "comment": "Will order again!",
+        "createdAt": "2026-06-11T09:11:02.317Z"
+      }
+    ],
+    "createdAt": "2026-06-11T04:09:23.347Z"
+  },
+  {
+    "_id": "rst_gpxueddk",
+    "name": "Spice Route",
+    "cuisine": "Indian",
+    "address": "21 Jayanagar, Bangalore",
+    "isVeg": false,
+    "deliveryTime": "30-45",
+    "minOrder": 180,
+    "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=800&auto=format&fit=crop",
+    "rating": 4,
+    "numReviews": 189,
+    "reviews": [
+      {
+        "_id": "rev_sxw7p91s",
+        "name": "Vikram R",
+        "rating": 5,
+        "comment": "Will order again!",
+        "createdAt": "2026-07-04T01:05:01.280Z"
+      },
+      {
+        "_id": "rev_m01c3niv",
+        "name": "Divya N",
+        "rating": 5,
+        "comment": "Value for money!",
+        "createdAt": "2026-07-01T03:32:03.364Z"
+      },
+      {
+        "_id": "rev_u36mjtc9",
+        "name": "Priya M",
+        "rating": 4,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-17T15:44:45.270Z"
+      },
+      {
+        "_id": "rev_ffqf54vp",
+        "name": "Arjun K",
+        "rating": 4,
+        "comment": "Average, could be better.",
+        "createdAt": "2026-06-23T08:02:49.970Z"
+      },
+      {
+        "_id": "rev_sbm4tyrj",
+        "name": "Vikram R",
+        "rating": 5,
+        "comment": "Will order again!",
+        "createdAt": "2026-06-15T15:07:02.126Z"
+      },
+      {
+        "_id": "rev_xozp9ztc",
+        "name": "Arjun K",
+        "rating": 5,
+        "comment": "Will order again!",
+        "createdAt": "2026-06-29T06:03:28.671Z"
+      },
+      {
+        "_id": "rev_qgg6s1b6",
+        "name": "Aisha B",
+        "rating": 4,
+        "comment": "Fantastic quality!",
+        "createdAt": "2026-06-16T17:03:01.081Z"
+      },
+      {
+        "_id": "rev_w5wvx3ug",
+        "name": "Priya M",
+        "rating": 5,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-05T18:12:12.727Z"
+      },
+      {
+        "_id": "rev_9v1j8c21",
+        "name": "Divya N",
+        "rating": 5,
+        "comment": "Fantastic quality!",
+        "createdAt": "2026-06-17T23:32:44.029Z"
+      }
+    ],
+    "createdAt": "2026-01-12T05:41:05.227Z"
+  },
+  {
+    "_id": "rst_rm8cjb10",
+    "name": "Thai Orchid",
+    "cuisine": "Thai",
+    "address": "44 Whitefield, Bangalore",
+    "isVeg": false,
+    "deliveryTime": "30-40",
+    "minOrder": 250,
+    "image": "https://images.unsplash.com/photo-1562565652-a0d8f0c59eb4?w=800&auto=format&fit=crop",
+    "rating": 4.3,
+    "numReviews": 88,
+    "reviews": [
+      {
+        "_id": "rev_mndao5os",
+        "name": "Priya M",
+        "rating": 4,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-05T01:15:21.857Z"
+      },
+      {
+        "_id": "rev_pqszo5iv",
+        "name": "Rahul S",
+        "rating": 5,
+        "comment": "Absolutely loved it!",
+        "createdAt": "2026-06-12T11:44:41.800Z"
+      },
+      {
+        "_id": "rev_oitxhafb",
+        "name": "Kiran P",
+        "rating": 4,
+        "comment": "Will order again!",
+        "createdAt": "2026-06-14T12:21:47.029Z"
+      },
+      {
+        "_id": "rev_w3w910xy",
+        "name": "Aisha B",
+        "rating": 4,
+        "comment": "Absolutely loved it!",
+        "createdAt": "2026-06-26T13:39:30.807Z"
+      }
+    ],
+    "createdAt": "2025-10-12T19:36:45.323Z"
+  },
+  {
+    "_id": "rst_ijpdi0ht",
+    "name": "Taco Loco",
+    "cuisine": "Mexican",
+    "address": "8 HSR Layout, Bangalore",
+    "isVeg": false,
+    "deliveryTime": "20-30",
+    "minOrder": 200,
+    "image": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800&auto=format&fit=crop",
+    "rating": 4.1,
+    "numReviews": 134,
+    "reviews": [
+      {
+        "_id": "rev_4b557e6g",
+        "name": "Priya M",
+        "rating": 5,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-14T10:12:21.265Z"
+      },
+      {
+        "_id": "rev_13iptky6",
+        "name": "Vikram R",
+        "rating": 4,
+        "comment": "Will order again!",
+        "createdAt": "2026-07-02T09:49:13.230Z"
+      },
+      {
+        "_id": "rev_xmsndz9d",
+        "name": "Aisha B",
+        "rating": 5,
+        "comment": "Great taste and quick delivery.",
+        "createdAt": "2026-06-06T19:28:54.112Z"
+      },
+      {
+        "_id": "rev_ky0lm4es",
+        "name": "Vikram R",
+        "rating": 4,
+        "comment": "Absolutely loved it!",
+        "createdAt": "2026-06-23T18:24:45.636Z"
+      },
+      {
+        "_id": "rev_1pu5n4yl",
+        "name": "Arjun K",
+        "rating": 4,
+        "comment": "Average, could be better.",
+        "createdAt": "2026-06-22T23:57:29.537Z"
+      },
+      {
+        "_id": "rev_aj4eiaah",
+        "name": "Rahul S",
+        "rating": 4,
+        "comment": "Great taste and quick delivery.",
+        "createdAt": "2026-06-15T12:21:50.097Z"
+      }
+    ],
+    "createdAt": "2026-04-21T15:57:42.658Z"
+  },
+  {
+    "_id": "rst_ns0wpyvs",
+    "name": "Sweet Dreams",
+    "cuisine": "Desserts",
+    "address": "3 Malleshwaram, Bangalore",
+    "isVeg": true,
+    "deliveryTime": "15-25",
+    "minOrder": 100,
+    "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=800&auto=format&fit=crop",
+    "rating": 4.8,
+    "numReviews": 214,
+    "reviews": [
+      {
+        "_id": "rev_caq53q5s",
+        "name": "Rahul S",
+        "rating": 5,
+        "comment": "Very fresh ingredients.",
+        "createdAt": "2026-06-28T10:36:39.951Z"
+      },
+      {
+        "_id": "rev_h9oq1eok",
+        "name": "Sunita T",
+        "rating": 4,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-16T16:52:53.857Z"
+      },
+      {
+        "_id": "rev_b2xucmxz",
+        "name": "Divya N",
+        "rating": 4,
+        "comment": "Very fresh ingredients.",
+        "createdAt": "2026-06-29T07:56:05.918Z"
+      },
+      {
+        "_id": "rev_0cmw6ssk",
+        "name": "Rahul S",
+        "rating": 5,
+        "comment": "Average, could be better.",
+        "createdAt": "2026-06-06T18:10:57.933Z"
+      },
+      {
+        "_id": "rev_6klbhuez",
+        "name": "Arjun K",
+        "rating": 4,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-20T05:10:43.735Z"
+      },
+      {
+        "_id": "rev_2gqdempe",
+        "name": "Rahul S",
+        "rating": 4,
+        "comment": "Very fresh ingredients.",
+        "createdAt": "2026-06-30T14:46:09.230Z"
+      },
+      {
+        "_id": "rev_0v97vndp",
+        "name": "Sunita T",
+        "rating": 4,
+        "comment": "Average, could be better.",
+        "createdAt": "2026-06-06T10:24:32.986Z"
+      },
+      {
+        "_id": "rev_6pcgimt7",
+        "name": "Priya M",
+        "rating": 4,
+        "comment": "Will order again!",
+        "createdAt": "2026-06-18T21:50:36.313Z"
+      },
+      {
+        "_id": "rev_1wjkyg3v",
+        "name": "Arjun K",
+        "rating": 5,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-13T00:09:49.825Z"
+      },
+      {
+        "_id": "rev_uapsgbj9",
+        "name": "Arjun K",
+        "rating": 4,
+        "comment": "Fantastic quality!",
+        "createdAt": "2026-06-21T00:41:41.168Z"
+      }
+    ],
+    "createdAt": "2026-04-20T12:09:09.883Z"
+  },
+  {
+    "_id": "rst_9k7ur7a7",
+    "name": "Noodle House",
+    "cuisine": "Asian",
+    "address": "16 Marathahalli, Bangalore",
+    "isVeg": false,
+    "deliveryTime": "20-35",
+    "minOrder": 160,
+    "image": "https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=800&auto=format&fit=crop",
+    "rating": 4,
+    "numReviews": 145,
+    "reviews": [
+      {
+        "_id": "rev_x064az7l",
+        "name": "Kiran P",
+        "rating": 5,
+        "comment": "Absolutely loved it!",
+        "createdAt": "2026-06-07T17:58:48.448Z"
+      },
+      {
+        "_id": "rev_oukqw9bp",
+        "name": "Vikram R",
+        "rating": 5,
+        "comment": "Great taste and quick delivery.",
+        "createdAt": "2026-06-08T20:14:12.686Z"
+      },
+      {
+        "_id": "rev_82bdj459",
+        "name": "Divya N",
+        "rating": 5,
+        "comment": "Absolutely loved it!",
+        "createdAt": "2026-06-19T03:03:32.862Z"
+      },
+      {
+        "_id": "rev_advypcp7",
+        "name": "Kiran P",
+        "rating": 4,
+        "comment": "Fantastic quality!",
+        "createdAt": "2026-07-03T08:04:23.193Z"
+      },
+      {
+        "_id": "rev_d4zvsihz",
+        "name": "Vikram R",
+        "rating": 5,
+        "comment": "Absolutely loved it!",
+        "createdAt": "2026-06-29T21:19:55.745Z"
+      },
+      {
+        "_id": "rev_4jw7dmsv",
+        "name": "Priya M",
+        "rating": 5,
+        "comment": "Average, could be better.",
+        "createdAt": "2026-06-11T10:04:19.658Z"
+      },
+      {
+        "_id": "rev_6vdm4bxs",
+        "name": "Arjun K",
+        "rating": 5,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-26T08:58:57.233Z"
+      }
+    ],
+    "createdAt": "2025-10-13T02:23:57.178Z"
+  },
+  {
+    "_id": "rst_z1hskfvm",
+    "name": "The Grill House",
+    "cuisine": "BBQ",
+    "address": "28 Hebbal, Bangalore",
+    "isVeg": false,
+    "deliveryTime": "35-50",
+    "minOrder": 400,
+    "image": "https://images.unsplash.com/photo-1558030006-450675393462?w=800&auto=format&fit=crop",
+    "rating": 4.5,
+    "numReviews": 76,
+    "reviews": [
+      {
+        "_id": "rev_6w3sy9ix",
+        "name": "Arjun K",
+        "rating": 4,
+        "comment": "Great taste and quick delivery.",
+        "createdAt": "2026-06-18T09:42:37.154Z"
+      },
+      {
+        "_id": "rev_ot2v8tyx",
+        "name": "Divya N",
+        "rating": 4,
+        "comment": "Fantastic quality!",
+        "createdAt": "2026-06-10T03:44:09.039Z"
+      },
+      {
+        "_id": "rev_xjsw6w07",
+        "name": "Aisha B",
+        "rating": 5,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-16T09:41:06.734Z"
+      }
+    ],
+    "createdAt": "2026-02-19T14:17:36.197Z"
+  },
+  {
+    "_id": "rst_r53jus76",
+    "name": "Mumbai Masala",
+    "cuisine": "Indian",
+    "address": "5 Rajajinagar, Bangalore",
+    "isVeg": false,
+    "deliveryTime": "25-35",
+    "minOrder": 150,
+    "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=800&auto=format&fit=crop",
+    "rating": 4.2,
+    "numReviews": 265,
+    "reviews": [
+      {
+        "_id": "rev_9ovmc4bo",
+        "name": "Divya N",
+        "rating": 5,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-22T22:39:33.744Z"
+      },
+      {
+        "_id": "rev_r68adk1h",
+        "name": "Vikram R",
+        "rating": 4,
+        "comment": "Average, could be better.",
+        "createdAt": "2026-06-13T07:18:18.791Z"
+      },
+      {
+        "_id": "rev_ychlkfpl",
+        "name": "Aisha B",
+        "rating": 5,
+        "comment": "Will order again!",
+        "createdAt": "2026-06-13T17:43:05.859Z"
+      },
+      {
+        "_id": "rev_559j6hlp",
+        "name": "Priya M",
+        "rating": 5,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-17T03:15:34.666Z"
+      },
+      {
+        "_id": "rev_vrj328nv",
+        "name": "Priya M",
+        "rating": 4,
+        "comment": "Very fresh ingredients.",
+        "createdAt": "2026-06-26T18:40:18.389Z"
+      },
+      {
+        "_id": "rev_ujt9p6ak",
+        "name": "Arjun K",
+        "rating": 4,
+        "comment": "Average, could be better.",
+        "createdAt": "2026-06-27T21:28:26.190Z"
+      },
+      {
+        "_id": "rev_spptps2e",
+        "name": "Divya N",
+        "rating": 4,
+        "comment": "Will order again!",
+        "createdAt": "2026-06-11T21:40:25.770Z"
+      },
+      {
+        "_id": "rev_4dwlps70",
+        "name": "Divya N",
+        "rating": 5,
+        "comment": "Fantastic quality!",
+        "createdAt": "2026-06-27T14:45:02.748Z"
+      },
+      {
+        "_id": "rev_lplfjr5y",
+        "name": "Arjun K",
+        "rating": 5,
+        "comment": "Will order again!",
+        "createdAt": "2026-06-25T18:19:08.633Z"
+      },
+      {
+        "_id": "rev_aw0kaj93",
+        "name": "Rahul S",
+        "rating": 5,
+        "comment": "Average, could be better.",
+        "createdAt": "2026-07-02T21:52:27.915Z"
+      },
+      {
+        "_id": "rev_u1z6hv4j",
+        "name": "Rahul S",
+        "rating": 5,
+        "comment": "Will order again!",
+        "createdAt": "2026-06-14T07:13:54.329Z"
+      },
+      {
+        "_id": "rev_xsccd2vb",
+        "name": "Aisha B",
+        "rating": 4,
+        "comment": "Value for money!",
+        "createdAt": "2026-06-24T22:07:06.445Z"
+      },
+      {
+        "_id": "rev_xl9421bf",
+        "name": "Arjun K",
+        "rating": 5,
+        "comment": "Absolutely loved it!",
+        "createdAt": "2026-06-22T17:04:58.996Z"
+      }
+    ],
+    "createdAt": "2025-08-08T11:47:35.223Z"
+  },
+  {
+    "_id": "rst_0y1i9j4x",
+    "name": "Sushi Central",
+    "cuisine": "Japanese",
+    "address": "62 Cunningham Road, Bangalore",
+    "isVeg": false,
+    "deliveryTime": "35-50",
+    "minOrder": 300,
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245754?w=800&auto=format&fit=crop",
+    "rating": 4.6,
+    "numReviews": 103,
+    "reviews": [
+      {
+        "_id": "rev_9r7lax1f",
+        "name": "Kiran P",
+        "rating": 5,
+        "comment": "Fantastic quality!",
+        "createdAt": "2026-06-30T02:15:44.298Z"
+      },
+      {
+        "_id": "rev_yyv8euzk",
+        "name": "Priya M",
+        "rating": 5,
+        "comment": "Will order again!",
+        "createdAt": "2026-06-22T23:27:25.918Z"
+      },
+      {
+        "_id": "rev_8w1v2qdm",
+        "name": "Rahul S",
+        "rating": 5,
+        "comment": "Absolutely loved it!",
+        "createdAt": "2026-06-17T14:42:28.359Z"
+      },
+      {
+        "_id": "rev_doktzaui",
+        "name": "Vikram R",
+        "rating": 4,
+        "comment": "Fantastic quality!",
+        "createdAt": "2026-06-05T10:41:44.382Z"
+      },
+      {
+        "_id": "rev_jy0sx8wp",
+        "name": "Divya N",
+        "rating": 5,
+        "comment": "Absolutely loved it!",
+        "createdAt": "2026-06-18T18:18:59.681Z"
+      }
+    ],
+    "createdAt": "2025-09-20T21:49:47.663Z"
+  }
+]

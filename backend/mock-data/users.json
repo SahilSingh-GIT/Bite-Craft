@@ -1,0 +1,1393 @@
+[
+  {
+    "_id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+    "name": "Demo Admin",
+    "email": "admin@example.com",
+    "password": "admin123",
+    "phoneNumber": "9999999999",
+    "avatar": {
+      "public_id": "demo_admin",
+      "url": "https://ui-avatars.com/api/?name=Admin&background=FF6B35&color=fff&size=150"
+    },
+    "role": "admin",
+    "createdAt": "2026-07-04T19:00:04.949Z"
+  },
+  {
+    "_id": "bbbbbbbbbbbbbbbbbbbbbbbb",
+    "name": "Demo User",
+    "email": "user@example.com",
+    "password": "password123",
+    "phoneNumber": "8888888888",
+    "avatar": {
+      "public_id": "demo_user",
+      "url": "https://ui-avatars.com/api/?name=User&background=4ECDC4&color=fff&size=150"
+    },
+    "role": "user",
+    "createdAt": "2026-07-04T19:00:04.949Z"
+  },
+  {
+    "_id": "2c53c84a8af15a3f4fed873a",
+    "name": "Amit Patel 0",
+    "email": "user0@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541000",
+    "avatar": {
+      "public_id": "avatar_2c53c84a8af15a3f4fed873a",
+      "url": "https://images.unsplash.com/photo-1500000000000?w=150"
+    },
+    "role": "admin",
+    "createdAt": "2026-07-04T18:45:20.675Z"
+  },
+  {
+    "_id": "a423a53add76564b24e40f8d",
+    "name": "Priya Nair 1",
+    "email": "user1@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541001",
+    "avatar": {
+      "public_id": "avatar_a423a53add76564b24e40f8d",
+      "url": "https://images.unsplash.com/photo-1500000010000?w=150"
+    },
+    "role": "admin",
+    "createdAt": "2026-07-03T18:45:20.675Z"
+  },
+  {
+    "_id": "9e6acc5ebbb3e0cb13ac5567",
+    "name": "Vikram Singh 2",
+    "email": "user2@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541002",
+    "avatar": {
+      "public_id": "avatar_9e6acc5ebbb3e0cb13ac5567",
+      "url": "https://images.unsplash.com/photo-1500000020000?w=150"
+    },
+    "role": "admin",
+    "createdAt": "2026-07-02T18:45:20.675Z"
+  },
+  {
+    "_id": "58e844b3723b428c7c0fb111",
+    "name": "Neha Sharma 3",
+    "email": "user3@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541003",
+    "avatar": {
+      "public_id": "avatar_58e844b3723b428c7c0fb111",
+      "url": "https://images.unsplash.com/photo-1500000030000?w=150"
+    },
+    "role": "admin",
+    "createdAt": "2026-07-01T18:45:20.675Z"
+  },
+  {
+    "_id": "4ded318e60b1f400f6ea8792",
+    "name": "Siddharth Rao 4",
+    "email": "user4@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541004",
+    "avatar": {
+      "public_id": "avatar_4ded318e60b1f400f6ea8792",
+      "url": "https://images.unsplash.com/photo-1500000040000?w=150"
+    },
+    "role": "admin",
+    "createdAt": "2026-06-30T18:45:20.675Z"
+  },
+  {
+    "_id": "9c4a9f9f8801aa2aca95c225",
+    "name": "Aditi Bhat 5",
+    "email": "user5@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541005",
+    "avatar": {
+      "public_id": "avatar_9c4a9f9f8801aa2aca95c225",
+      "url": "https://images.unsplash.com/photo-1500000050000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-29T18:45:20.676Z"
+  },
+  {
+    "_id": "e3e2f538047c79e8821cd403",
+    "name": "Rohan Das 6",
+    "email": "user6@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541006",
+    "avatar": {
+      "public_id": "avatar_e3e2f538047c79e8821cd403",
+      "url": "https://images.unsplash.com/photo-1500000060000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-28T18:45:20.676Z"
+  },
+  {
+    "_id": "0a359380c5e3bd9dfddc07a7",
+    "name": "Kirti Joshi 7",
+    "email": "user7@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541007",
+    "avatar": {
+      "public_id": "avatar_0a359380c5e3bd9dfddc07a7",
+      "url": "https://images.unsplash.com/photo-1500000070000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-27T18:45:20.676Z"
+  },
+  {
+    "_id": "f963f3df1f99ebb698eed049",
+    "name": "Sanjay Sen 8",
+    "email": "user8@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541008",
+    "avatar": {
+      "public_id": "avatar_f963f3df1f99ebb698eed049",
+      "url": "https://images.unsplash.com/photo-1500000080000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-26T18:45:20.676Z"
+  },
+  {
+    "_id": "5daa87deac9d5325df9b8f9d",
+    "name": "Meera Pillai 9",
+    "email": "user9@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541009",
+    "avatar": {
+      "public_id": "avatar_5daa87deac9d5325df9b8f9d",
+      "url": "https://images.unsplash.com/photo-1500000090000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-25T18:45:20.676Z"
+  },
+  {
+    "_id": "b30e69fac0e40c76089c0429",
+    "name": "John Smith 10",
+    "email": "user10@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541010",
+    "avatar": {
+      "public_id": "avatar_b30e69fac0e40c76089c0429",
+      "url": "https://images.unsplash.com/photo-1500000100000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-24T18:45:20.676Z"
+  },
+  {
+    "_id": "55c4951c73d81880d50d7c54",
+    "name": "Emma Watson 11",
+    "email": "user11@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541011",
+    "avatar": {
+      "public_id": "avatar_55c4951c73d81880d50d7c54",
+      "url": "https://images.unsplash.com/photo-1500000110000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-23T18:45:20.676Z"
+  },
+  {
+    "_id": "2c8ebedfb30c4b2286ae6b57",
+    "name": "Oliver Twist 12",
+    "email": "user12@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541012",
+    "avatar": {
+      "public_id": "avatar_2c8ebedfb30c4b2286ae6b57",
+      "url": "https://images.unsplash.com/photo-1500000120000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-22T18:45:20.676Z"
+  },
+  {
+    "_id": "c1fe11057c2b8f0f0390dae1",
+    "name": "Bruce Wayne 13",
+    "email": "user13@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541013",
+    "avatar": {
+      "public_id": "avatar_c1fe11057c2b8f0f0390dae1",
+      "url": "https://images.unsplash.com/photo-1500000130000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-21T18:45:20.676Z"
+  },
+  {
+    "_id": "cd5fd2b94439c566364cca7e",
+    "name": "Clark Kent 14",
+    "email": "user14@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541014",
+    "avatar": {
+      "public_id": "avatar_cd5fd2b94439c566364cca7e",
+      "url": "https://images.unsplash.com/photo-1500000140000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-20T18:45:20.676Z"
+  },
+  {
+    "_id": "5c6d2256356a03de9b05c55f",
+    "name": "Tony Stark 15",
+    "email": "user15@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541015",
+    "avatar": {
+      "public_id": "avatar_5c6d2256356a03de9b05c55f",
+      "url": "https://images.unsplash.com/photo-1500000150000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-19T18:45:20.676Z"
+  },
+  {
+    "_id": "c8cff7cddc34e262fce7326b",
+    "name": "Peter Parker 16",
+    "email": "user16@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541016",
+    "avatar": {
+      "public_id": "avatar_c8cff7cddc34e262fce7326b",
+      "url": "https://images.unsplash.com/photo-1500000160000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-18T18:45:20.676Z"
+  },
+  {
+    "_id": "c8c36ce043a602bbfc566cf4",
+    "name": "Diana Prince 17",
+    "email": "user17@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541017",
+    "avatar": {
+      "public_id": "avatar_c8c36ce043a602bbfc566cf4",
+      "url": "https://images.unsplash.com/photo-1500000170000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-17T18:45:20.676Z"
+  },
+  {
+    "_id": "cdd22c4b534ac3ee3b0690a3",
+    "name": "Steve Rogers 18",
+    "email": "user18@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541018",
+    "avatar": {
+      "public_id": "avatar_cdd22c4b534ac3ee3b0690a3",
+      "url": "https://images.unsplash.com/photo-1500000180000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-16T18:45:20.676Z"
+  },
+  {
+    "_id": "ace4949b26fb3169f70cd530",
+    "name": "Natasha Romanoff 19",
+    "email": "user19@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541019",
+    "avatar": {
+      "public_id": "avatar_ace4949b26fb3169f70cd530",
+      "url": "https://images.unsplash.com/photo-1500000190000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-15T18:45:20.676Z"
+  },
+  {
+    "_id": "d9723a37dd4de95708342edf",
+    "name": "Abhishek 20",
+    "email": "user20@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541020",
+    "avatar": {
+      "public_id": "avatar_d9723a37dd4de95708342edf",
+      "url": "https://images.unsplash.com/photo-1500000200000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-14T18:45:20.676Z"
+  },
+  {
+    "_id": "e13aea2a5d49881caf33a571",
+    "name": "Deepika 21",
+    "email": "user21@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541021",
+    "avatar": {
+      "public_id": "avatar_e13aea2a5d49881caf33a571",
+      "url": "https://images.unsplash.com/photo-1500000210000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-13T18:45:20.676Z"
+  },
+  {
+    "_id": "fe23815c42a5261ac0c86d55",
+    "name": "Ranbeer 22",
+    "email": "user22@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541022",
+    "avatar": {
+      "public_id": "avatar_fe23815c42a5261ac0c86d55",
+      "url": "https://images.unsplash.com/photo-1500000220000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-12T18:45:20.676Z"
+  },
+  {
+    "_id": "928f2916731cdb57e5431ba8",
+    "name": "Alia 23",
+    "email": "user23@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541023",
+    "avatar": {
+      "public_id": "avatar_928f2916731cdb57e5431ba8",
+      "url": "https://images.unsplash.com/photo-1500000230000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-11T18:45:20.676Z"
+  },
+  {
+    "_id": "2c1d5912fac066f9c6725770",
+    "name": "Karan 24",
+    "email": "user24@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541024",
+    "avatar": {
+      "public_id": "avatar_2c1d5912fac066f9c6725770",
+      "url": "https://images.unsplash.com/photo-1500000240000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-10T18:45:20.676Z"
+  },
+  {
+    "_id": "a905a68ab5415a59ce489122",
+    "name": "Kareena 25",
+    "email": "user25@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541025",
+    "avatar": {
+      "public_id": "avatar_a905a68ab5415a59ce489122",
+      "url": "https://images.unsplash.com/photo-1500000250000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-09T18:45:20.676Z"
+  },
+  {
+    "_id": "87d0e5ab386e2123a7f18f64",
+    "name": "Salman 26",
+    "email": "user26@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541026",
+    "avatar": {
+      "public_id": "avatar_87d0e5ab386e2123a7f18f64",
+      "url": "https://images.unsplash.com/photo-1500000260000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-08T18:45:20.676Z"
+  },
+  {
+    "_id": "139c9b18d40ddc2bf261b641",
+    "name": "Aamir 27",
+    "email": "user27@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541027",
+    "avatar": {
+      "public_id": "avatar_139c9b18d40ddc2bf261b641",
+      "url": "https://images.unsplash.com/photo-1500000270000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-07T18:45:20.676Z"
+  },
+  {
+    "_id": "45036cafb63cbb37e7035249",
+    "name": "Shahrukh 28",
+    "email": "user28@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541028",
+    "avatar": {
+      "public_id": "avatar_45036cafb63cbb37e7035249",
+      "url": "https://images.unsplash.com/photo-1500000280000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-06T18:45:20.676Z"
+  },
+  {
+    "_id": "863918c4abee04ef5bb56c7f",
+    "name": "Katrina 29",
+    "email": "user29@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541029",
+    "avatar": {
+      "public_id": "avatar_863918c4abee04ef5bb56c7f",
+      "url": "https://images.unsplash.com/photo-1500000290000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-05T18:45:20.676Z"
+  },
+  {
+    "_id": "44aa1be92013e9aec393ba49",
+    "name": "Hritik 30",
+    "email": "user30@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541030",
+    "avatar": {
+      "public_id": "avatar_44aa1be92013e9aec393ba49",
+      "url": "https://images.unsplash.com/photo-1500000300000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-04T18:45:20.676Z"
+  },
+  {
+    "_id": "e3b7c9f1a4e77c865dc4b6b2",
+    "name": "Priyanka 31",
+    "email": "user31@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541031",
+    "avatar": {
+      "public_id": "avatar_e3b7c9f1a4e77c865dc4b6b2",
+      "url": "https://images.unsplash.com/photo-1500000310000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-03T18:45:20.676Z"
+  },
+  {
+    "_id": "586b4f91a9aad3b162553e0a",
+    "name": "Virat 32",
+    "email": "user32@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541032",
+    "avatar": {
+      "public_id": "avatar_586b4f91a9aad3b162553e0a",
+      "url": "https://images.unsplash.com/photo-1500000320000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-02T18:45:20.676Z"
+  },
+  {
+    "_id": "07d2dcb63d0d57110133f4b1",
+    "name": "Anushka 33",
+    "email": "user33@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541033",
+    "avatar": {
+      "public_id": "avatar_07d2dcb63d0d57110133f4b1",
+      "url": "https://images.unsplash.com/photo-1500000330000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-06-01T18:45:20.676Z"
+  },
+  {
+    "_id": "40936c0744d6ffa85e249f99",
+    "name": "MS Dhoni 34",
+    "email": "user34@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541034",
+    "avatar": {
+      "public_id": "avatar_40936c0744d6ffa85e249f99",
+      "url": "https://images.unsplash.com/photo-1500000340000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-31T18:45:20.676Z"
+  },
+  {
+    "_id": "29b4fcbd1ddfe1cb2a2ae3f4",
+    "name": "Sachin 35",
+    "email": "user35@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541035",
+    "avatar": {
+      "public_id": "avatar_29b4fcbd1ddfe1cb2a2ae3f4",
+      "url": "https://images.unsplash.com/photo-1500000350000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-30T18:45:20.676Z"
+  },
+  {
+    "_id": "de758716687981532ce20b84",
+    "name": "Kapil 36",
+    "email": "user36@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541036",
+    "avatar": {
+      "public_id": "avatar_de758716687981532ce20b84",
+      "url": "https://images.unsplash.com/photo-1500000360000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-29T18:45:20.676Z"
+  },
+  {
+    "_id": "fa5252dbf30c49fc69e641e4",
+    "name": "Sunil 37",
+    "email": "user37@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541037",
+    "avatar": {
+      "public_id": "avatar_fa5252dbf30c49fc69e641e4",
+      "url": "https://images.unsplash.com/photo-1500000370000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-28T18:45:20.676Z"
+  },
+  {
+    "_id": "cdafe3174719032a62709532",
+    "name": "Ravi 38",
+    "email": "user38@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541038",
+    "avatar": {
+      "public_id": "avatar_cdafe3174719032a62709532",
+      "url": "https://images.unsplash.com/photo-1500000380000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-27T18:45:20.676Z"
+  },
+  {
+    "_id": "777e39ebf78913e60f11777c",
+    "name": "Sourav 39",
+    "email": "user39@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541039",
+    "avatar": {
+      "public_id": "avatar_777e39ebf78913e60f11777c",
+      "url": "https://images.unsplash.com/photo-1500000390000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-26T18:45:20.676Z"
+  },
+  {
+    "_id": "817de114431e46f9e1c2893b",
+    "name": "Rahul Dravid 40",
+    "email": "user40@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541040",
+    "avatar": {
+      "public_id": "avatar_817de114431e46f9e1c2893b",
+      "url": "https://images.unsplash.com/photo-1500000400000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-25T18:45:20.676Z"
+  },
+  {
+    "_id": "c101a087ad8bb3f65b38808b",
+    "name": "Jasprit 41",
+    "email": "user41@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541041",
+    "avatar": {
+      "public_id": "avatar_c101a087ad8bb3f65b38808b",
+      "url": "https://images.unsplash.com/photo-1500000410000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-24T18:45:20.676Z"
+  },
+  {
+    "_id": "5f7e2061cdd709de0fcb05b8",
+    "name": "Rohit 42",
+    "email": "user42@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541042",
+    "avatar": {
+      "public_id": "avatar_5f7e2061cdd709de0fcb05b8",
+      "url": "https://images.unsplash.com/photo-1500000420000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-23T18:45:20.676Z"
+  },
+  {
+    "_id": "d3c44c05301f2a39088bb9b7",
+    "name": "Hardik 43",
+    "email": "user43@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541043",
+    "avatar": {
+      "public_id": "avatar_d3c44c05301f2a39088bb9b7",
+      "url": "https://images.unsplash.com/photo-1500000430000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-22T18:45:20.676Z"
+  },
+  {
+    "_id": "c821aa26f05eb86795c6efd5",
+    "name": "KLRahul 44",
+    "email": "user44@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541044",
+    "avatar": {
+      "public_id": "avatar_c821aa26f05eb86795c6efd5",
+      "url": "https://images.unsplash.com/photo-1500000440000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-21T18:45:20.676Z"
+  },
+  {
+    "_id": "419a3b601b82a9f1d3a6ab4d",
+    "name": "Rishabh 45",
+    "email": "user45@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541045",
+    "avatar": {
+      "public_id": "avatar_419a3b601b82a9f1d3a6ab4d",
+      "url": "https://images.unsplash.com/photo-1500000450000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-20T18:45:20.676Z"
+  },
+  {
+    "_id": "8231759e351dffc94e04ff2f",
+    "name": "Shreyas 46",
+    "email": "user46@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541046",
+    "avatar": {
+      "public_id": "avatar_8231759e351dffc94e04ff2f",
+      "url": "https://images.unsplash.com/photo-1500000460000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-19T18:45:20.676Z"
+  },
+  {
+    "_id": "46391ca6f127b37f38388452",
+    "name": "Yuzvendra 47",
+    "email": "user47@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541047",
+    "avatar": {
+      "public_id": "avatar_46391ca6f127b37f38388452",
+      "url": "https://images.unsplash.com/photo-1500000470000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-18T18:45:20.676Z"
+  },
+  {
+    "_id": "2f2e8b00fa4dd33a7f38e77c",
+    "name": "Ravindra 48",
+    "email": "user48@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541048",
+    "avatar": {
+      "public_id": "avatar_2f2e8b00fa4dd33a7f38e77c",
+      "url": "https://images.unsplash.com/photo-1500000480000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-17T18:45:20.676Z"
+  },
+  {
+    "_id": "befd797f0e77e4315e607439",
+    "name": "Axar 49",
+    "email": "user49@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541049",
+    "avatar": {
+      "public_id": "avatar_befd797f0e77e4315e607439",
+      "url": "https://images.unsplash.com/photo-1500000490000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-16T18:45:20.676Z"
+  },
+  {
+    "_id": "548e6b96876e93dd38d5e586",
+    "name": "Rami 50",
+    "email": "user50@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541050",
+    "avatar": {
+      "public_id": "avatar_548e6b96876e93dd38d5e586",
+      "url": "https://images.unsplash.com/photo-1500000500000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-15T18:45:20.676Z"
+  },
+  {
+    "_id": "46d9ec623221dc8787f6c6da",
+    "name": "Geeta 51",
+    "email": "user51@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541051",
+    "avatar": {
+      "public_id": "avatar_46d9ec623221dc8787f6c6da",
+      "url": "https://images.unsplash.com/photo-1500000510000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-14T18:45:20.676Z"
+  },
+  {
+    "_id": "7ea95c46a8faa079420003a9",
+    "name": "Babita 52",
+    "email": "user52@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541052",
+    "avatar": {
+      "public_id": "avatar_7ea95c46a8faa079420003a9",
+      "url": "https://images.unsplash.com/photo-1500000520000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-13T18:45:20.676Z"
+  },
+  {
+    "_id": "4a106803482e365ac99570cf",
+    "name": "Phogat 53",
+    "email": "user53@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541053",
+    "avatar": {
+      "public_id": "avatar_4a106803482e365ac99570cf",
+      "url": "https://images.unsplash.com/photo-1500000530000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-12T18:45:20.676Z"
+  },
+  {
+    "_id": "26830f1874be733d0a544017",
+    "name": "Sindhu 54",
+    "email": "user54@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541054",
+    "avatar": {
+      "public_id": "avatar_26830f1874be733d0a544017",
+      "url": "https://images.unsplash.com/photo-1500000540000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-11T18:45:20.676Z"
+  },
+  {
+    "_id": "b0caf4073e5212fd9bc4a56d",
+    "name": "Mary Kom 55",
+    "email": "user55@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541055",
+    "avatar": {
+      "public_id": "avatar_b0caf4073e5212fd9bc4a56d",
+      "url": "https://images.unsplash.com/photo-1500000550000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-10T18:45:20.676Z"
+  },
+  {
+    "_id": "24d56f11f06bdad0c5e0069d",
+    "name": "Mirabai 56",
+    "email": "user56@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541056",
+    "avatar": {
+      "public_id": "avatar_24d56f11f06bdad0c5e0069d",
+      "url": "https://images.unsplash.com/photo-1500000560000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-09T18:45:20.676Z"
+  },
+  {
+    "_id": "6c729219a1819f68a7be89b9",
+    "name": "Lovlina 57",
+    "email": "user57@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541057",
+    "avatar": {
+      "public_id": "avatar_6c729219a1819f68a7be89b9",
+      "url": "https://images.unsplash.com/photo-1500000570000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-08T18:45:20.676Z"
+  },
+  {
+    "_id": "8f6cb4bf775bcfe8dec38765",
+    "name": "Neeraj 58",
+    "email": "user58@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541058",
+    "avatar": {
+      "public_id": "avatar_8f6cb4bf775bcfe8dec38765",
+      "url": "https://images.unsplash.com/photo-1500000580000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-07T18:45:20.676Z"
+  },
+  {
+    "_id": "7efe85096c8d92709140ba83",
+    "name": "Chopra 59",
+    "email": "user59@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541059",
+    "avatar": {
+      "public_id": "avatar_7efe85096c8d92709140ba83",
+      "url": "https://images.unsplash.com/photo-1500000590000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-06T18:45:20.676Z"
+  },
+  {
+    "_id": "8919c6d11c59f051edb3fff0",
+    "name": "Abhinav 60",
+    "email": "user60@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541060",
+    "avatar": {
+      "public_id": "avatar_8919c6d11c59f051edb3fff0",
+      "url": "https://images.unsplash.com/photo-1500000600000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-05T18:45:20.676Z"
+  },
+  {
+    "_id": "f211ccae8f6bf70045d70bb2",
+    "name": "Leander 61",
+    "email": "user61@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541061",
+    "avatar": {
+      "public_id": "avatar_f211ccae8f6bf70045d70bb2",
+      "url": "https://images.unsplash.com/photo-1500000610000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-04T18:45:20.676Z"
+  },
+  {
+    "_id": "3cf42e898aa8785ca3685455",
+    "name": "Mahesh 62",
+    "email": "user62@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541062",
+    "avatar": {
+      "public_id": "avatar_3cf42e898aa8785ca3685455",
+      "url": "https://images.unsplash.com/photo-1500000620000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-03T18:45:20.678Z"
+  },
+  {
+    "_id": "8f18dcb4a6021cfc401d05aa",
+    "name": "Sania 63",
+    "email": "user63@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541063",
+    "avatar": {
+      "public_id": "avatar_8f18dcb4a6021cfc401d05aa",
+      "url": "https://images.unsplash.com/photo-1500000630000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-02T18:45:20.678Z"
+  },
+  {
+    "_id": "d13b294ec021ba36cba9486f",
+    "name": "Milkha 64",
+    "email": "user64@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541064",
+    "avatar": {
+      "public_id": "avatar_d13b294ec021ba36cba9486f",
+      "url": "https://images.unsplash.com/photo-1500000640000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-05-01T18:45:20.678Z"
+  },
+  {
+    "_id": "3762e2469dbf36abda5d6787",
+    "name": "Dhyan 65",
+    "email": "user65@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541065",
+    "avatar": {
+      "public_id": "avatar_3762e2469dbf36abda5d6787",
+      "url": "https://images.unsplash.com/photo-1500000650000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-30T18:45:20.678Z"
+  },
+  {
+    "_id": "32a0d7b09b828470789b44ea",
+    "name": "Amit Patel 66",
+    "email": "user66@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541066",
+    "avatar": {
+      "public_id": "avatar_32a0d7b09b828470789b44ea",
+      "url": "https://images.unsplash.com/photo-1500000660000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-29T18:45:20.678Z"
+  },
+  {
+    "_id": "662d756bdfaa12bb3abb870b",
+    "name": "Priya Nair 67",
+    "email": "user67@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541067",
+    "avatar": {
+      "public_id": "avatar_662d756bdfaa12bb3abb870b",
+      "url": "https://images.unsplash.com/photo-1500000670000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-28T18:45:20.678Z"
+  },
+  {
+    "_id": "46ba610ffaca0afce1c76781",
+    "name": "Vikram Singh 68",
+    "email": "user68@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541068",
+    "avatar": {
+      "public_id": "avatar_46ba610ffaca0afce1c76781",
+      "url": "https://images.unsplash.com/photo-1500000680000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-27T18:45:20.678Z"
+  },
+  {
+    "_id": "263a1e4b3328d649ea00fdb7",
+    "name": "Neha Sharma 69",
+    "email": "user69@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541069",
+    "avatar": {
+      "public_id": "avatar_263a1e4b3328d649ea00fdb7",
+      "url": "https://images.unsplash.com/photo-1500000690000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-26T18:45:20.678Z"
+  },
+  {
+    "_id": "f51d14fb3d97787491de7a64",
+    "name": "Siddharth Rao 70",
+    "email": "user70@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541070",
+    "avatar": {
+      "public_id": "avatar_f51d14fb3d97787491de7a64",
+      "url": "https://images.unsplash.com/photo-1500000700000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-25T18:45:20.678Z"
+  },
+  {
+    "_id": "e4fa2640cb9cd65610049a4c",
+    "name": "Aditi Bhat 71",
+    "email": "user71@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541071",
+    "avatar": {
+      "public_id": "avatar_e4fa2640cb9cd65610049a4c",
+      "url": "https://images.unsplash.com/photo-1500000710000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-24T18:45:20.678Z"
+  },
+  {
+    "_id": "39c27b229f0dcfc3ace76cfa",
+    "name": "Rohan Das 72",
+    "email": "user72@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541072",
+    "avatar": {
+      "public_id": "avatar_39c27b229f0dcfc3ace76cfa",
+      "url": "https://images.unsplash.com/photo-1500000720000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-23T18:45:20.678Z"
+  },
+  {
+    "_id": "bb2fe64699d705972a3ce550",
+    "name": "Kirti Joshi 73",
+    "email": "user73@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541073",
+    "avatar": {
+      "public_id": "avatar_bb2fe64699d705972a3ce550",
+      "url": "https://images.unsplash.com/photo-1500000730000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-22T18:45:20.678Z"
+  },
+  {
+    "_id": "c9628ac9571386115ef91618",
+    "name": "Sanjay Sen 74",
+    "email": "user74@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541074",
+    "avatar": {
+      "public_id": "avatar_c9628ac9571386115ef91618",
+      "url": "https://images.unsplash.com/photo-1500000740000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-21T18:45:20.678Z"
+  },
+  {
+    "_id": "0ea2287ef86a9aec090a8cb5",
+    "name": "Meera Pillai 75",
+    "email": "user75@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541075",
+    "avatar": {
+      "public_id": "avatar_0ea2287ef86a9aec090a8cb5",
+      "url": "https://images.unsplash.com/photo-1500000750000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-20T18:45:20.678Z"
+  },
+  {
+    "_id": "3b8af02fd557983737501643",
+    "name": "John Smith 76",
+    "email": "user76@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541076",
+    "avatar": {
+      "public_id": "avatar_3b8af02fd557983737501643",
+      "url": "https://images.unsplash.com/photo-1500000760000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-19T18:45:20.678Z"
+  },
+  {
+    "_id": "8e2c202add16f4844ea40315",
+    "name": "Emma Watson 77",
+    "email": "user77@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541077",
+    "avatar": {
+      "public_id": "avatar_8e2c202add16f4844ea40315",
+      "url": "https://images.unsplash.com/photo-1500000770000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-18T18:45:20.678Z"
+  },
+  {
+    "_id": "0838bd7b53dd434db66eab27",
+    "name": "Oliver Twist 78",
+    "email": "user78@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541078",
+    "avatar": {
+      "public_id": "avatar_0838bd7b53dd434db66eab27",
+      "url": "https://images.unsplash.com/photo-1500000780000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-17T18:45:20.678Z"
+  },
+  {
+    "_id": "5fa4853b2f8cdd58dad40eee",
+    "name": "Bruce Wayne 79",
+    "email": "user79@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541079",
+    "avatar": {
+      "public_id": "avatar_5fa4853b2f8cdd58dad40eee",
+      "url": "https://images.unsplash.com/photo-1500000790000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-16T18:45:20.678Z"
+  },
+  {
+    "_id": "365fabebc8bef6fcb87a0a08",
+    "name": "Clark Kent 80",
+    "email": "user80@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541080",
+    "avatar": {
+      "public_id": "avatar_365fabebc8bef6fcb87a0a08",
+      "url": "https://images.unsplash.com/photo-1500000800000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-15T18:45:20.678Z"
+  },
+  {
+    "_id": "e40b168a8501e46601eaa9c1",
+    "name": "Tony Stark 81",
+    "email": "user81@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541081",
+    "avatar": {
+      "public_id": "avatar_e40b168a8501e46601eaa9c1",
+      "url": "https://images.unsplash.com/photo-1500000810000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-14T18:45:20.678Z"
+  },
+  {
+    "_id": "b14ab7d8ecd29ff0b01538a8",
+    "name": "Peter Parker 82",
+    "email": "user82@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541082",
+    "avatar": {
+      "public_id": "avatar_b14ab7d8ecd29ff0b01538a8",
+      "url": "https://images.unsplash.com/photo-1500000820000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-13T18:45:20.678Z"
+  },
+  {
+    "_id": "aa24bf383670c2b19e0377a2",
+    "name": "Diana Prince 83",
+    "email": "user83@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541083",
+    "avatar": {
+      "public_id": "avatar_aa24bf383670c2b19e0377a2",
+      "url": "https://images.unsplash.com/photo-1500000830000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-12T18:45:20.678Z"
+  },
+  {
+    "_id": "8c1f4e94f7ab769f10187be5",
+    "name": "Steve Rogers 84",
+    "email": "user84@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541084",
+    "avatar": {
+      "public_id": "avatar_8c1f4e94f7ab769f10187be5",
+      "url": "https://images.unsplash.com/photo-1500000840000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-11T18:45:20.678Z"
+  },
+  {
+    "_id": "0f65e8b15c910232c0834a66",
+    "name": "Natasha Romanoff 85",
+    "email": "user85@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541085",
+    "avatar": {
+      "public_id": "avatar_0f65e8b15c910232c0834a66",
+      "url": "https://images.unsplash.com/photo-1500000850000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-10T18:45:20.678Z"
+  },
+  {
+    "_id": "95c474c047e023f928e3912f",
+    "name": "Abhishek 86",
+    "email": "user86@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541086",
+    "avatar": {
+      "public_id": "avatar_95c474c047e023f928e3912f",
+      "url": "https://images.unsplash.com/photo-1500000860000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-09T18:45:20.678Z"
+  },
+  {
+    "_id": "da00560bf2d910fda02d58f2",
+    "name": "Deepika 87",
+    "email": "user87@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541087",
+    "avatar": {
+      "public_id": "avatar_da00560bf2d910fda02d58f2",
+      "url": "https://images.unsplash.com/photo-1500000870000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-08T18:45:20.678Z"
+  },
+  {
+    "_id": "1bbb8632607471d75af54f4d",
+    "name": "Ranbeer 88",
+    "email": "user88@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541088",
+    "avatar": {
+      "public_id": "avatar_1bbb8632607471d75af54f4d",
+      "url": "https://images.unsplash.com/photo-1500000880000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-07T18:45:20.678Z"
+  },
+  {
+    "_id": "9df03ecb30af09180ab4da88",
+    "name": "Alia 89",
+    "email": "user89@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541089",
+    "avatar": {
+      "public_id": "avatar_9df03ecb30af09180ab4da88",
+      "url": "https://images.unsplash.com/photo-1500000890000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-06T18:45:20.678Z"
+  },
+  {
+    "_id": "de00a4f2ffeff3dc2701dc10",
+    "name": "Karan 90",
+    "email": "user90@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541090",
+    "avatar": {
+      "public_id": "avatar_de00a4f2ffeff3dc2701dc10",
+      "url": "https://images.unsplash.com/photo-1500000900000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-05T18:45:20.678Z"
+  },
+  {
+    "_id": "b5aca2855beae9319a0733ea",
+    "name": "Kareena 91",
+    "email": "user91@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541091",
+    "avatar": {
+      "public_id": "avatar_b5aca2855beae9319a0733ea",
+      "url": "https://images.unsplash.com/photo-1500000910000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-04T18:45:20.678Z"
+  },
+  {
+    "_id": "4cb0e79b197f653489bf4778",
+    "name": "Salman 92",
+    "email": "user92@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541092",
+    "avatar": {
+      "public_id": "avatar_4cb0e79b197f653489bf4778",
+      "url": "https://images.unsplash.com/photo-1500000920000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-03T18:45:20.678Z"
+  },
+  {
+    "_id": "5d3aaea2cdb56ebf6b5a73f4",
+    "name": "Aamir 93",
+    "email": "user93@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541093",
+    "avatar": {
+      "public_id": "avatar_5d3aaea2cdb56ebf6b5a73f4",
+      "url": "https://images.unsplash.com/photo-1500000930000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-02T18:45:20.678Z"
+  },
+  {
+    "_id": "12351556f189bc6b8652bb4b",
+    "name": "Shahrukh 94",
+    "email": "user94@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541094",
+    "avatar": {
+      "public_id": "avatar_12351556f189bc6b8652bb4b",
+      "url": "https://images.unsplash.com/photo-1500000940000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-04-01T18:45:20.678Z"
+  },
+  {
+    "_id": "38c5de11c9f8bb09c9a0cd01",
+    "name": "Katrina 95",
+    "email": "user95@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541095",
+    "avatar": {
+      "public_id": "avatar_38c5de11c9f8bb09c9a0cd01",
+      "url": "https://images.unsplash.com/photo-1500000950000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-03-31T18:45:20.678Z"
+  },
+  {
+    "_id": "6956aeff223c7d827ba6b88a",
+    "name": "Hritik 96",
+    "email": "user96@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541096",
+    "avatar": {
+      "public_id": "avatar_6956aeff223c7d827ba6b88a",
+      "url": "https://images.unsplash.com/photo-1500000960000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-03-30T18:45:20.678Z"
+  },
+  {
+    "_id": "125f719fdcc6fb1b5aef2c3a",
+    "name": "Priyanka 97",
+    "email": "user97@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541097",
+    "avatar": {
+      "public_id": "avatar_125f719fdcc6fb1b5aef2c3a",
+      "url": "https://images.unsplash.com/photo-1500000970000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-03-29T18:45:20.678Z"
+  },
+  {
+    "_id": "5e092fe1025af19a0e9993b6",
+    "name": "Virat 98",
+    "email": "user98@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541098",
+    "avatar": {
+      "public_id": "avatar_5e092fe1025af19a0e9993b6",
+      "url": "https://images.unsplash.com/photo-1500000980000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-03-28T18:45:20.678Z"
+  },
+  {
+    "_id": "33d5c1e547a7accb088281a3",
+    "name": "Anushka 99",
+    "email": "user99@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541099",
+    "avatar": {
+      "public_id": "avatar_33d5c1e547a7accb088281a3",
+      "url": "https://images.unsplash.com/photo-1500000990000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-03-27T18:45:20.678Z"
+  },
+  {
+    "_id": "1361b39dad9a4d00015d2609",
+    "name": "MS Dhoni 100",
+    "email": "user100@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541100",
+    "avatar": {
+      "public_id": "avatar_1361b39dad9a4d00015d2609",
+      "url": "https://images.unsplash.com/photo-1500001000000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-03-26T18:45:20.678Z"
+  },
+  {
+    "_id": "e9322b28875b7e7057d2acd4",
+    "name": "Sachin 101",
+    "email": "user101@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541101",
+    "avatar": {
+      "public_id": "avatar_e9322b28875b7e7057d2acd4",
+      "url": "https://images.unsplash.com/photo-1500001010000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-03-25T18:45:20.678Z"
+  },
+  {
+    "_id": "632d3733a9da51434fe0f58a",
+    "name": "Kapil 102",
+    "email": "user102@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541102",
+    "avatar": {
+      "public_id": "avatar_632d3733a9da51434fe0f58a",
+      "url": "https://images.unsplash.com/photo-1500001020000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-03-24T18:45:20.678Z"
+  },
+  {
+    "_id": "c507fc4fd2049e8db5baaece",
+    "name": "Sunil 103",
+    "email": "user103@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541103",
+    "avatar": {
+      "public_id": "avatar_c507fc4fd2049e8db5baaece",
+      "url": "https://images.unsplash.com/photo-1500001030000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-03-23T18:45:20.678Z"
+  },
+  {
+    "_id": "1f3486a51500309710b93342",
+    "name": "Ravi 104",
+    "email": "user104@bitecraft.com",
+    "password": "password123",
+    "phoneNumber": "9876541104",
+    "avatar": {
+      "public_id": "avatar_1f3486a51500309710b93342",
+      "url": "https://images.unsplash.com/photo-1500001040000?w=150"
+    },
+    "role": "user",
+    "createdAt": "2026-03-22T18:45:20.678Z"
+  }
+]

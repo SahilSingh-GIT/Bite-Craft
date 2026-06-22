@@ -1,0 +1,22 @@
+[
+  {
+    "_id": "user_admin_001",
+    "name": "Admin User",
+    "email": "admin@bitecraft.com",
+    "password": "admin123",
+    "phone": "9999999999",
+    "role": "admin",
+    "avatar": "https://ui-avatars.com/api/?name=Admin+User&background=FF6B35&color=fff&size=150&bold=true",
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "user_demo_001",
+    "name": "Demo User",
+    "email": "user@bitecraft.com",
+    "password": "user123",
+    "phone": "8888888888",
+    "role": "user",
+    "avatar": "https://ui-avatars.com/api/?name=Demo+User&background=4ECDC4&color=fff&size=150&bold=true",
+    "createdAt": "2024-01-15T00:00:00.000Z"
+  }
+]

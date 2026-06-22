@@ -1,0 +1,23 @@
+[
+  {
+    "code": "WELCOME50",
+    "discount": 50,
+    "minAmount": 300,
+    "maxDiscount": 150,
+    "description": "50% off up to ₹150"
+  },
+  {
+    "code": "SAVE100",
+    "discount": 20,
+    "minAmount": 500,
+    "maxDiscount": 100,
+    "description": "20% off up to ₹100 on orders above ₹500"
+  },
+  {
+    "code": "FEAST20",
+    "discount": 20,
+    "minAmount": 400,
+    "maxDiscount": 80,
+    "description": "20% off up to ₹80"
+  }
+]

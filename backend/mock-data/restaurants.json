@@ -1,0 +1,2810 @@
+[
+  {
+    "_id": "62d9e2b19be452745a7ff75f",
+    "name": "Bella Italia",
+    "isVeg": true,
+    "address": "123 Gourmet St, Foodville",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.9998983465747,
+        77.59322077611755
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_62d9e2b19be452745a7ff75f",
+        "url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.658Z"
+  },
+  {
+    "_id": "263ef0cd390b2773a06fbf14",
+    "name": "Tandoori Flames",
+    "isVeg": false,
+    "address": "456 Masala Rd, Currytown",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.929608673796622,
+        77.55224259514209
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_263ef0cd390b2773a06fbf14",
+        "url": "https://images.unsplash.com/photo-1601050690597-df056fb4ce78?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.658Z"
+  },
+  {
+    "_id": "83bbbed57a561e9202033e0c",
+    "name": "Golden Dragon",
+    "isVeg": false,
+    "address": "789 Wok Way, Chinatown",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.964402054830838,
+        77.57244142412593
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_83bbbed57a561e9202033e0c",
+        "url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.658Z"
+  },
+  {
+    "_id": "3e00c8d4748cdb34b1cce3b7",
+    "name": "Sakura Sushi Bar",
+    "isVeg": false,
+    "address": "101 Wasabi Blvd, Little Tokyo",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.958486173990998,
+        77.58013022753099
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_3e00c8d4748cdb34b1cce3b7",
+        "url": "https://images.unsplash.com/photo-1583623025817-d180a2221d0a?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.658Z"
+  },
+  {
+    "_id": "9e36119b43b483373961f21e",
+    "name": "Taco Fiesta",
+    "isVeg": true,
+    "address": "202 Salsa Ave, Mexico City",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.985181237471048,
+        77.63210131023064
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_9e36119b43b483373961f21e",
+        "url": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.658Z"
+  },
+  {
+    "_id": "a5d0149f8de87ee229165eed",
+    "name": "Burger Haven",
+    "isVeg": false,
+    "address": "303 Fryer Ln, Burger City",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.987838052307385,
+        77.59040248701335
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_a5d0149f8de87ee229165eed",
+        "url": "https://images.unsplash.com/photo-1571066811602-71683a3f680d?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.658Z"
+  },
+  {
+    "_id": "0eef6a163d2bf995a4ed73e0",
+    "name": "Green & Crisp",
+    "isVeg": false,
+    "address": "404 Leafy Rd, Greentown",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.01814682950939,
+        77.5737388483175
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.658Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_0eef6a163d2bf995a4ed73e0",
+        "url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.658Z"
+  },
+  {
+    "_id": "c661a5ff8ab6abefcf6f7de6",
+    "name": "Sweet Treat Bakery",
+    "isVeg": false,
+    "address": "505 Sugar St, Sweetville",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.95372619740413,
+        77.56370613859734
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_c661a5ff8ab6abefcf6f7de6",
+        "url": "https://images.unsplash.com/photo-1587314168485-3236d6710814?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "13ef1bf095d808683460e32b",
+    "name": "Asian Street Food",
+    "isVeg": true,
+    "address": "606 Bamboo Grove, Beijing",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.019927378321427,
+        77.55456134727075
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_13ef1bf095d808683460e32b",
+        "url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "d17bbac71476a0e77ed0e928",
+    "name": "Pizzeria Napoli",
+    "isVeg": false,
+    "address": "707 Crust Rd, Naples",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.986003998464895,
+        77.55969924043687
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_d17bbac71476a0e77ed0e928",
+        "url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "6f5f671cad58ec730daa1d9f",
+    "name": "Royal Biryani House",
+    "isVeg": false,
+    "address": "808 Dumpling Lane, Shanghai",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.99983308198696,
+        77.61855904790804
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_6f5f671cad58ec730daa1d9f",
+        "url": "https://images.unsplash.com/photo-1601050690597-df056fb4ce78?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "111107344ab9db8235df0e01",
+    "name": "Wok N Roll",
+    "isVeg": false,
+    "address": "909 Taco Plaza, Guadalajara",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.92840673090529,
+        77.57599510627594
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_111107344ab9db8235df0e01",
+        "url": "https://images.unsplash.com/photo-1525755662778-989d0524087e?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "25ae3e1f3b77b9650b765a5a",
+    "name": "Kyoto Zen",
+    "isVeg": true,
+    "address": "123 Gourmet St, Foodville",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.92340796310579,
+        77.64219141694693
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_25ae3e1f3b77b9650b765a5a",
+        "url": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "e0f2748813ecbd04d4edfc06",
+    "name": "El Sombrero",
+    "isVeg": false,
+    "address": "456 Masala Rd, Currytown",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.992480708620052,
+        77.57146194951446
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_e0f2748813ecbd04d4edfc06",
+        "url": "https://images.unsplash.com/photo-1615870216519-2f9fa575fa5c?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "a86ac84ee99d72194975ed21",
+    "name": "The Daily Grind",
+    "isVeg": false,
+    "address": "789 Wok Way, Chinatown",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.933475869397462,
+        77.59780097872361
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_a86ac84ee99d72194975ed21",
+        "url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "f419436edc23f839955c37e3",
+    "name": "Lean & Green",
+    "isVeg": false,
+    "address": "101 Wasabi Blvd, Little Tokyo",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.943625821677495,
+        77.60799578278154
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_f419436edc23f839955c37e3",
+        "url": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "cf5afece80f8c2e89d3dbb44",
+    "name": "Cupcake Corner",
+    "isVeg": true,
+    "address": "202 Salsa Ave, Mexico City",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.939912812913402,
+        77.57517326347974
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_cf5afece80f8c2e89d3dbb44",
+        "url": "https://images.unsplash.com/photo-1551024601-bec78aea704b?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "9bcbba92b2be4e880bda8e44",
+    "name": "Noodle Station",
+    "isVeg": false,
+    "address": "303 Fryer Ln, Burger City",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.008463181784963,
+        77.61795486653145
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_9bcbba92b2be4e880bda8e44",
+        "url": "https://images.unsplash.com/photo-1552611052-33e04de081de?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "32652fcae3a615d6853d35e2",
+    "name": "Curry Leaf",
+    "isVeg": false,
+    "address": "404 Leafy Rd, Greentown",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.973836976967023,
+        77.55301078447795
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_32652fcae3a615d6853d35e2",
+        "url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "d2eb6d48fb72a3ced2499058",
+    "name": "Mama's Kitchen",
+    "isVeg": false,
+    "address": "505 Sugar St, Sweetville",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.006306770766859,
+        77.61682188653639
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_d2eb6d48fb72a3ced2499058",
+        "url": "https://images.unsplash.com/photo-1601050690597-df056fb4ce78?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "18987da1baeb4ece79bfd592",
+    "name": "Spice Junction",
+    "isVeg": true,
+    "address": "606 Bamboo Grove, Beijing",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.974817949784606,
+        77.58531516770337
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_18987da1baeb4ece79bfd592",
+        "url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "ef4c76d4f519e10986a9ed17",
+    "name": "Szechuan Palace",
+    "isVeg": false,
+    "address": "707 Crust Rd, Naples",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.946472580966422,
+        77.55767771737871
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_ef4c76d4f519e10986a9ed17",
+        "url": "https://images.unsplash.com/photo-1583623025817-d180a2221d0a?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "667a49212da1dea94611f368",
+    "name": "Tokyo Diner",
+    "isVeg": false,
+    "address": "808 Dumpling Lane, Shanghai",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.006338817130066,
+        77.55699945109123
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_667a49212da1dea94611f368",
+        "url": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "fa0df4a4bad4cfa849a011ed",
+    "name": "Burrito Bandits",
+    "isVeg": false,
+    "address": "909 Taco Plaza, Guadalajara",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.982588493240478,
+        77.57390066715855
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_fa0df4a4bad4cfa849a011ed",
+        "url": "https://images.unsplash.com/photo-1571066811602-71683a3f680d?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "a25075567a6eabe629f65f81",
+    "name": "Buns & Brews",
+    "isVeg": true,
+    "address": "123 Gourmet St, Foodville",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.00213624949829,
+        77.6084327540842
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_a25075567a6eabe629f65f81",
+        "url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "c6a64d99c8f1c2831af273da",
+    "name": "Salad Stop",
+    "isVeg": false,
+    "address": "456 Masala Rd, Currytown",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.978151323865573,
+        77.56198490019524
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_c6a64d99c8f1c2831af273da",
+        "url": "https://images.unsplash.com/photo-1587314168485-3236d6710814?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "5d1fe733cb022a4397250ede",
+    "name": "The Chocolate Factory",
+    "isVeg": false,
+    "address": "789 Wok Way, Chinatown",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.014612091661306,
+        77.62672101334229
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_5d1fe733cb022a4397250ede",
+        "url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "e63c3e4ed9ce68b5234bce2d",
+    "name": "Panda Express",
+    "isVeg": false,
+    "address": "101 Wasabi Blvd, Little Tokyo",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.934061970588518,
+        77.55472285806616
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_e63c3e4ed9ce68b5234bce2d",
+        "url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "86621b24fae50ef31c2ff189",
+    "name": "Trattoria Toscana",
+    "isVeg": true,
+    "address": "202 Salsa Ave, Mexico City",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.923889498401678,
+        77.59751841188897
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_86621b24fae50ef31c2ff189",
+        "url": "https://images.unsplash.com/photo-1601050690597-df056fb4ce78?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "e50442115f1b6a39ac0c3dee",
+    "name": "Biryani Bistro",
+    "isVeg": false,
+    "address": "303 Fryer Ln, Burger City",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.967293581098017,
+        77.5923044935086
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_e50442115f1b6a39ac0c3dee",
+        "url": "https://images.unsplash.com/photo-1525755662778-989d0524087e?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "615de245144f2e2b91e92586",
+    "name": "Dim Sum Parlor",
+    "isVeg": false,
+    "address": "404 Leafy Rd, Greentown",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.934107077509616,
+        77.58980564407894
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_615de245144f2e2b91e92586",
+        "url": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.659Z"
+  },
+  {
+    "_id": "240edf8f34ffc78495e8c4f5",
+    "name": "Sushi Express",
+    "isVeg": false,
+    "address": "505 Sugar St, Sweetville",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.93376024953915,
+        77.5741147424884
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.659Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_240edf8f34ffc78495e8c4f5",
+        "url": "https://images.unsplash.com/photo-1615870216519-2f9fa575fa5c?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "babe7d196b3e443f8d3d4149",
+    "name": "Cantina Mexicana",
+    "isVeg": true,
+    "address": "606 Bamboo Grove, Beijing",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.003783205559634,
+        77.59471203100625
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_babe7d196b3e443f8d3d4149",
+        "url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "d01da98ee1dadde0535c5af5",
+    "name": "Slider Station",
+    "isVeg": false,
+    "address": "707 Crust Rd, Naples",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.985065595153483,
+        77.55866985362444
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_d01da98ee1dadde0535c5af5",
+        "url": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "c848ffa3560df4928894ed94",
+    "name": "Juice Press",
+    "isVeg": false,
+    "address": "808 Dumpling Lane, Shanghai",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.936329737059832,
+        77.587660553754
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_c848ffa3560df4928894ed94",
+        "url": "https://images.unsplash.com/photo-1551024601-bec78aea704b?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "83692068937fd34dd5b8c1d9",
+    "name": "Cookie Dough Co",
+    "isVeg": false,
+    "address": "909 Taco Plaza, Guadalajara",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.957138101646327,
+        77.57774011873941
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_83692068937fd34dd5b8c1d9",
+        "url": "https://images.unsplash.com/photo-1552611052-33e04de081de?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "95ecf921018e90ffcad60f38",
+    "name": "Red Lantern",
+    "isVeg": true,
+    "address": "123 Gourmet St, Foodville",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.01925281085547,
+        77.60947819633277
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_95ecf921018e90ffcad60f38",
+        "url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "3f8a3914c90cb6d4e50c6955",
+    "name": "Olive Garden Cafe",
+    "isVeg": false,
+    "address": "456 Masala Rd, Currytown",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.952761656731562,
+        77.57459073743648
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_3f8a3914c90cb6d4e50c6955",
+        "url": "https://images.unsplash.com/photo-1601050690597-df056fb4ce78?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "d86711bcbf9e008859d0c536",
+    "name": "Delhi Durbar",
+    "isVeg": false,
+    "address": "789 Wok Way, Chinatown",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.016692756570063,
+        77.57748686106049
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_d86711bcbf9e008859d0c536",
+        "url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "545387b192e0390e64cd44dd",
+    "name": "Great Wall",
+    "isVeg": false,
+    "address": "101 Wasabi Blvd, Little Tokyo",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.006462265260346,
+        77.63944874046291
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_545387b192e0390e64cd44dd",
+        "url": "https://images.unsplash.com/photo-1583623025817-d180a2221d0a?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "1c0bfbf7a646d96e3c4d5f96",
+    "name": "Wasabi Grill",
+    "isVeg": true,
+    "address": "202 Salsa Ave, Mexico City",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.951360428292329,
+        77.5480745118734
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_1c0bfbf7a646d96e3c4d5f96",
+        "url": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "5a6a50390d73f0b72adfad60",
+    "name": "Taqueria Express",
+    "isVeg": false,
+    "address": "303 Fryer Ln, Burger City",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.949195891019981,
+        77.59078307697762
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_5a6a50390d73f0b72adfad60",
+        "url": "https://images.unsplash.com/photo-1571066811602-71683a3f680d?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "30cfa5f12483b0f6decaaf42",
+    "name": "Waffle House",
+    "isVeg": false,
+    "address": "404 Leafy Rd, Greentown",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.985492647643552,
+        77.57430343625839
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_30cfa5f12483b0f6decaaf42",
+        "url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "49aadafb3c69443796fa5e7f",
+    "name": "Organica",
+    "isVeg": false,
+    "address": "505 Sugar St, Sweetville",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.995736545294735,
+        77.6067131524614
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_49aadafb3c69443796fa5e7f",
+        "url": "https://images.unsplash.com/photo-1587314168485-3236d6710814?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "8cf7aa69a1906ce76342b6df",
+    "name": "Noodle Bar",
+    "isVeg": true,
+    "address": "606 Bamboo Grove, Beijing",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.964478308432508,
+        77.56959195231948
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_8cf7aa69a1906ce76342b6df",
+        "url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "aa179158c8c8e08a9cb8e02b",
+    "name": "Tikka Town",
+    "isVeg": false,
+    "address": "707 Crust Rd, Naples",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.968493928972904,
+        77.55961578033748
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_aa179158c8c8e08a9cb8e02b",
+        "url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "e07b161a62560c174d25e216",
+    "name": "Chow Mein Express",
+    "isVeg": false,
+    "address": "808 Dumpling Lane, Shanghai",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.9231163709522,
+        77.60969802167419
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_e07b161a62560c174d25e216",
+        "url": "https://images.unsplash.com/photo-1601050690597-df056fb4ce78?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "a45cb1e55073845308633ee6",
+    "name": "Izakaya Tokyo",
+    "isVeg": false,
+    "address": "909 Taco Plaza, Guadalajara",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.95624388569105,
+        77.59875558558558
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_a45cb1e55073845308633ee6",
+        "url": "https://images.unsplash.com/photo-1525755662778-989d0524087e?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "48e847eded8fbed2e53b5235",
+    "name": "La Cucina",
+    "isVeg": true,
+    "address": "123 Gourmet St, Foodville",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.009139022746496,
+        77.62070483797486
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_48e847eded8fbed2e53b5235",
+        "url": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "bc0dd2c4a197a3e0f3783499",
+    "name": "Punjab Grill",
+    "isVeg": false,
+    "address": "456 Masala Rd, Currytown",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.929997222289371,
+        77.61464757217371
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_bc0dd2c4a197a3e0f3783499",
+        "url": "https://images.unsplash.com/photo-1615870216519-2f9fa575fa5c?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "41f1ad141232715efab01807",
+    "name": "Hao Chi",
+    "isVeg": false,
+    "address": "789 Wok Way, Chinatown",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        12.973569443817865,
+        77.5973937829728
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_41f1ad141232715efab01807",
+        "url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  },
+  {
+    "_id": "1c185ef9936f1e9973343718",
+    "name": "Matsuri Sushi",
+    "isVeg": false,
+    "address": "101 Wasabi Blvd, Little Tokyo",
+    "ratings": 4.3,
+    "numOfReviews": 3,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.014308902915655,
+        77.61750091367553
+      ]
+    },
+    "reviews": [
+      {
+        "name": "Suresh Kumar",
+        "rating": 5,
+        "Comment": "Absolutely delicious! Authentically prepared and super fresh.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "Anjali Gupta",
+        "rating": 4,
+        "Comment": "Great portions, the spice levels are balanced perfectly.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      },
+      {
+        "name": "David Miller",
+        "rating": 4,
+        "Comment": "Fast checkout and neat packaging. Will order again.",
+        "createdAt": "2026-07-04T18:45:20.660Z"
+      }
+    ],
+    "reviewSentiment": "positive",
+    "reviewSummaryBullets": [
+      "Excellent authentic tastes praised by patrons",
+      "Perfect portions and balanced spice notes",
+      "Neat packaging and rapid dispatch times"
+    ],
+    "reviewTopMentions": [
+      "Fresh",
+      "PortionSize",
+      "FastDelivery",
+      "BalancedSpice"
+    ],
+    "images": [
+      {
+        "public_id": "rest_1c185ef9936f1e9973343718",
+        "url": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500&auto=format&fit=crop"
+      }
+    ],
+    "createdAt": "2026-07-04T18:45:20.660Z"
+  }
+]
